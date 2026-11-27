@@ -6,7 +6,7 @@ Telecom companies lose revenue every time a customer cancels their service, and 
 ---
 
 ## Dataset Description
-- **Dataset:** Telco Customer Churn (`WA_Fn-UseC_-Telco-Customer-Churn.csv`, stored as `data/telco_customer_churn.csv`)
+- **Dataset:** Telco Customer Churn (`Telco-Customer-Churn.csv`, stored as `data/telco_customer_churn.csv`)
 - **Source:** Kaggle — `blastchar/telco-customer-churn`
 - **Why Selected:** Contains **7,043 rows** and **21 columns** (19 input features + 1 customer ID + 1 binary target), exceeding the assignment's minimums of 1,000 instances and 12 features. It is a realistic business problem with a mix of numeric and categorical features, **hidden missing values** (blank text in `TotalCharges`) and a clear **class imbalance**, so every preprocessing requirement is genuinely exercised.
 - **Duplicate Handling:** The `customerID` column is a unique identifier with no predictive value, so it was dropped. After that, **22** rows were exact duplicates of another customer's feature values and were removed prior to splitting, leaving **7,021** records (`X_train`: 5,616 rows; `X_test`: 1,405 rows exported to `test_data.csv`).
@@ -20,7 +20,7 @@ Telecom companies lose revenue every time a customer cancels their service, and 
 ---
 
 ## GitHub Repository Link
-- **Repository URL:** `<PASTE YOUR GITHUB REPO URL HERE>`
+- **Repository URL:** `https://github.com/Soumya-CTS-ML/2026ct05015_ML_Assignment_2.git`
 - **Expected Structure:**
   ```text
   project-folder/
